@@ -1,0 +1,19 @@
+# secrets
+rag/.env
+web/.env.local
+.env
+
+# data, caches, vector store
+rag/data/
+qdrant_storage/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+rag/.venv/
+.venv/
+
+# node
+node_modules/
+web/.next/

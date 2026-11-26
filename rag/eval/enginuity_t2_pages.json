@@ -1,0 +1,260 @@
+{
+  "source": "enginuity2025/enginuity-bench task-2-question-answering",
+  "method": "tables: part-number hits per PDF page text layer; figures: grayscale thumbnail correlation with pages before the table page",
+  "figures": {
+    "figure_01": {
+      "document_id": "data-2",
+      "page": 28,
+      "image_correlation": 0.542,
+      "runner_up": "p24 (0.242)",
+      "manual_title": "Figure 3. Cylinder Block (Sheet 3 of 3)",
+      "figure_number": "3",
+      "file": "figure_01.png",
+      "tables": [
+        "table_01_1",
+        "table_01_2"
+      ]
+    },
+    "figure_02": {
+      "document_id": "data-2",
+      "page": 32,
+      "image_correlation": 0.675,
+      "runner_up": "p28 (0.242)",
+      "manual_title": "Figure 4. Engine End Plates",
+      "figure_number": "4",
+      "file": "figure_02.jpg",
+      "tables": [
+        "table_02_1"
+      ]
+    },
+    "figure_03": {
+      "document_id": "data-2",
+      "page": 36,
+      "image_correlation": 0.997,
+      "runner_up": "p34 (0.256)",
+      "manual_title": "Figure 6. Cylinder Head",
+      "figure_number": "6",
+      "file": "figure_03.png",
+      "tables": [
+        "table_03_1"
+      ]
+    },
+    "figure_04": {
+      "document_id": "data-2",
+      "page": 62,
+      "image_correlation": 0.996,
+      "runner_up": "p64 (0.162)",
+      "manual_title": "Figure 17. Oil Filter Assembly and Sampling Valve",
+      "figure_number": "17",
+      "file": "figure_04.png",
+      "tables": [
+        "table_04_1"
+      ]
+    },
+    "figure_05": {
+      "document_id": "data-2",
+      "page": 84,
+      "image_correlation": 0.997,
+      "runner_up": "p80 (0.189)",
+      "manual_title": "Figure 27. Fuel Injector",
+      "figure_number": "27",
+      "file": "figure_05.png",
+      "tables": [
+        "table_05_1"
+      ]
+    },
+    "figure_06": {
+      "document_id": "data-2",
+      "page": 102,
+      "image_correlation": 0.995,
+      "runner_up": "p104 (0.299)",
+      "manual_title": "Figure 34. Turbocharger Assembly",
+      "figure_number": "34",
+      "file": "figure_06.png",
+      "tables": [
+        "table_06_1"
+      ]
+    },
+    "figure_07": {
+      "document_id": "data-2",
+      "page": 138,
+      "image_correlation": 0.996,
+      "runner_up": "p136 (0.162)",
+      "manual_title": "Figure 47. Water Pump Assembly",
+      "figure_number": "47",
+      "file": "figure_07.png",
+      "tables": [
+        "table_07_1"
+      ]
+    },
+    "figure_08": {
+      "document_id": "data-2",
+      "page": 150,
+      "image_correlation": 0.992,
+      "runner_up": "p149 (0.182)",
+      "manual_title": "Figure 52. 12V Alternator Assembly",
+      "figure_number": "52",
+      "file": "figure_08.png",
+      "tables": [
+        "table_08_1",
+        "table_08_2"
+      ]
+    },
+    "figure_09": {
+      "document_id": "data-2",
+      "page": 294,
+      "image_correlation": 0.998,
+      "runner_up": "p296 (0.361)",
+      "manual_title": "Figure 96. Transmission Assembly",
+      "figure_number": "96",
+      "file": "figure_09.png",
+      "tables": [
+        "table_09_1"
+      ]
+    },
+    "figure_10": {
+      "document_id": "data-2",
+      "page": 340,
+      "image_correlation": 0.993,
+      "runner_up": "p335 (0.184)",
+      "manual_title": "Figure 113. Transfer Case Mounting",
+      "figure_number": "113",
+      "file": "figure_10.png",
+      "tables": [
+        "table_10_1"
+      ]
+    },
+    "figure_11": {
+      "document_id": "data-2",
+      "page": 414,
+      "image_correlation": 0.995,
+      "runner_up": "p415 (0.192)",
+      "manual_title": "Figure 140. Brake Asseblies, No. 1 and No. 4 Axles",
+      "figure_number": "140",
+      "file": "figure_11.png",
+      "tables": [
+        "table_11_1",
+        "table_11_2"
+      ]
+    },
+    "figure_12": {
+      "document_id": "data-2",
+      "page": 542,
+      "image_correlation": 0.998,
+      "runner_up": "p544 (0.214)",
+      "manual_title": "Figure 172. Steering Reduction Gear Assembly/Installation",
+      "figure_number": "172",
+      "file": "figure_12.png",
+      "tables": [
+        "table_12_1"
+      ]
+    }
+  },
+  "tables": {
+    "table_01_1": {
+      "document_id": "data-2",
+      "page": 29,
+      "part_numbers_matched": 31,
+      "part_numbers_total": 31,
+      "runner_up": "data-2 p1052 (7)"
+    },
+    "table_01_2": {
+      "document_id": "data-2",
+      "page": 30,
+      "part_numbers_matched": 8,
+      "part_numbers_total": 8,
+      "runner_up": "data-2 p1052 (4)"
+    },
+    "table_02_1": {
+      "document_id": "data-2",
+      "page": 33,
+      "part_numbers_matched": 13,
+      "part_numbers_total": 13,
+      "runner_up": "data-9 p485 (2)"
+    },
+    "table_03_1": {
+      "document_id": "data-2",
+      "page": 37,
+      "part_numbers_matched": 8,
+      "part_numbers_total": 25,
+      "runner_up": "data-2 p1053 (2)"
+    },
+    "table_04_1": {
+      "document_id": "data-2",
+      "page": 63,
+      "part_numbers_matched": 23,
+      "part_numbers_total": 24,
+      "runner_up": "data-2 p1035 (3)"
+    },
+    "table_05_1": {
+      "document_id": "data-2",
+      "page": 85,
+      "part_numbers_matched": 15,
+      "part_numbers_total": 15,
+      "runner_up": "data-2 p1054 (4)"
+    },
+    "table_06_1": {
+      "document_id": "data-2",
+      "page": 103,
+      "part_numbers_matched": 26,
+      "part_numbers_total": 26,
+      "runner_up": "data-2 p1015 (8)"
+    },
+    "table_07_1": {
+      "document_id": "data-2",
+      "page": 139,
+      "part_numbers_matched": 20,
+      "part_numbers_total": 21,
+      "runner_up": "data-2 p1051 (3)"
+    },
+    "table_08_1": {
+      "document_id": "data-2",
+      "page": 151,
+      "part_numbers_matched": 29,
+      "part_numbers_total": 29,
+      "runner_up": "data-2 p157 (22)"
+    },
+    "table_08_2": {
+      "document_id": "data-2",
+      "page": 152,
+      "part_numbers_matched": 22,
+      "part_numbers_total": 23,
+      "runner_up": "data-2 p158 (16)"
+    },
+    "table_09_1": {
+      "document_id": "data-2",
+      "page": 295,
+      "part_numbers_matched": 3,
+      "part_numbers_total": 3,
+      "runner_up": "data-2 p1040 (1)"
+    },
+    "table_10_1": {
+      "document_id": "data-2",
+      "page": 341,
+      "part_numbers_matched": 10,
+      "part_numbers_total": 10,
+      "runner_up": "data-2 p626 (3)"
+    },
+    "table_11_1": {
+      "document_id": "data-2",
+      "page": 415,
+      "part_numbers_matched": 25,
+      "part_numbers_total": 25,
+      "runner_up": "data-2 p419 (16)"
+    },
+    "table_11_2": {
+      "document_id": "data-2",
+      "page": 416,
+      "part_numbers_matched": 11,
+      "part_numbers_total": 13,
+      "runner_up": "data-2 p420 (10)"
+    },
+    "table_12_1": {
+      "document_id": "data-2",
+      "page": 543,
+      "part_numbers_matched": 14,
+      "part_numbers_total": 22,
+      "runner_up": "data-2 p973 (7)"
+    }
+  }
+}
